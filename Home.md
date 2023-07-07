@@ -60,14 +60,14 @@
 
 ## Communication Apprehension and Eye Contact Anxiety in Video Conferences Involving Teleoperated Robot Avatars: A Subjective Evaluation Study(遠隔操作ロボットアバターを用いたビデオ会議におけるコミュニケーション不安とアイコンタクト不安：主観的評価研究) [#id07bf07]
 * URL:https://www.frontiersin.org/articles/10.3389/frobt.2021.758177/full
-* テレビ電話会議において遠隔操作ロボットアバターを利用することで、CA(コミュニケーション不安)やAEC(アイコンタクトにおける不安)を持つ人々のコミュニケーション支援が可能となるかを検討。~
+* テレビ電話会議において遠隔操作ロボットアバターを利用することで、CA(コミュニケーション不安)やAEC(アイコンタクトにおける不安)を持つ人々のコミュニケーション支援が可能となるかを検討。  
 インタビューされる人はロボットを通じインタビュアーと会話する。その様子をインタビュアーは別の部屋から観察する。
 
 ## Enhancing Communication Skills of Individuals With Autism Spectrum Disorders While Maintaining Social Distancing Using Two Tele-Operated Robots(2台の遠隔操作ロボットを使用して、社会的距離を保ちながら自閉症スペクトラム障害者のコミュニケーション能力を向上) [#g593d6c2]
 
 * URL:https://www.frontiersin.org/articles/10.3389/fpsyt.2020.598688/full
 * 参加者はペアにグループ分けされ、遠隔操作ロボットを通じて互いにコミュニケーションをとった。本研究の目的は、このシステムが ASD 患者の訓練に対するモチベーションを維持できるかどうか、また、私たちのシステムがコミュニケーション スキルの向上に役立つかどうかをテストすること
-* ASD指数の存在(AQ-J)~
+* ASD指数の存在(AQ-J)  
 →5 つの下位尺度 (ソーシャル スキル、注意の切り替え、細部への注意、想像力、コミュニケーション) を持つ短いアンケート
 * コミュニケーションに関する感情の自己評価のアンケートを実験前後に測定することで評価
 
