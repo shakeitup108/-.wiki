@@ -53,29 +53,3 @@
 * 会話の特定のターンにおいて次に返答が行われたかどうかを予測する会話継続可能性評価タスク（図 1）として学習を行う。
 入力は会話履歴、応答文、返答予測を行う対象のパーソナリティ
 
-## 発達障害者の交流を支援する半自律対話ロボットに関する研究 [#g18ae269]
-* URL:https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-20H00101/
-* 人が遠隔地から操作するロボットの傍に別の自律型ロボットを配置し，これら2体のロボットが生み出す対話にロボットの周囲にいる人々を引き込むことで，発達障害者がコミュニティの人々と交流できる対話システムを実現する．
-
-
-## Communication Apprehension and Eye Contact Anxiety in Video Conferences Involving Teleoperated Robot Avatars: A Subjective Evaluation Study(遠隔操作ロボットアバターを用いたビデオ会議におけるコミュニケーション不安とアイコンタクト不安：主観的評価研究) [#id07bf07]
-* URL:https://www.frontiersin.org/articles/10.3389/frobt.2021.758177/full
-* テレビ電話会議において遠隔操作ロボットアバターを利用することで、CA(コミュニケーション不安)やAEC(アイコンタクトにおける不安)を持つ人々のコミュニケーション支援が可能となるかを検討。  
-インタビューされる人はロボットを通じインタビュアーと会話する。その様子をインタビュアーは別の部屋から観察する。
-
-## Enhancing Communication Skills of Individuals With Autism Spectrum Disorders While Maintaining Social Distancing Using Two Tele-Operated Robots(2台の遠隔操作ロボットを使用して、社会的距離を保ちながら自閉症スペクトラム障害者のコミュニケーション能力を向上) [#g593d6c2]
-
-* URL:https://www.frontiersin.org/articles/10.3389/fpsyt.2020.598688/full
-* 参加者はペアにグループ分けされ、遠隔操作ロボットを通じて互いにコミュニケーションをとった。本研究の目的は、このシステムが ASD 患者の訓練に対するモチベーションを維持できるかどうか、また、私たちのシステムがコミュニケーション スキルの向上に役立つかどうかをテストすること
-* ASD指数の存在(AQ-J)  
-→5 つの下位尺度 (ソーシャル スキル、注意の切り替え、細部への注意、想像力、コミュニケーション) を持つ短いアンケート
-* コミュニケーションに関する感情の自己評価のアンケートを実験前後に測定することで評価
-
-## Use of a tele-operated robot to increase sociability in individuals with autism spectrum disorder who display Hikikomori(ひきこもりを示す自閉症スペクトラム障害者の社会性を高めるための遠隔操作ロボットの使用) [#edabf0e3]
-* URL:https://www.sciencedirect.com/science/article/abs/pii/S1876201821000447?via%3Dihub
-* 「OriHime」というビデオカメラとマイクが装備されている高さ20cmの遠隔操作ロボットを使用しASD患者のひきこもり支援。ユーザーが適切なボタンを押すと、OriHime はジェスチャーを通じて非言語コミュニケーションを行うことができる。
-
-## Optimal robot for intervention for individuals with autism spectrum disorders(自閉症スペクトラム障害者への介入に最適なロボット) [#n10c739c]
-* URL:https://onlinelibrary.wiley.com/doi/10.1111/pcn.13132
-* ASD患者を支援するうえでの主要なロボットについて
-
