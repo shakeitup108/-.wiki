@@ -53,3 +53,19 @@
 * 会話の特定のターンにおいて次に返答が行われたかどうかを予測する会話継続可能性評価タスク（図 1）として学習を行う。
 入力は会話履歴、応答文、返答予測を行う対象のパーソナリティ
 
+## 機械学習を用いた小児および成人の自閉症スペクトラム障害（ASD）の検出。 
+* URL:https://growthring.healthcare/learning/pubmed/detail/37311766/
+* ASD要因の分類と子供と成人のASD検出のために、ロジスティック回帰とサポートベクターマシンを含む2つの異なるML分類器を局所的に学習させることにより、FL技術を自閉症検出に独自に適用。提案モデルは、98%の精度（子供の場合）と81%の精度（成人の場合）でASDを予測した。
+
+
+## NIRSを用いた機械学習によるASDの診断補助指標の開発
+* URL:chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.cit.nihon-u.ac.jp/laboratorydata/kenkyu/kouennkai/reference/No.50/pdf/6-7.pdf
+*TD者及びASD者の脳活動をNIRSを用いて計測し、定量的な評価方法の検討をすることで、ASDの診断補助指標の開発を行う。
+
+##  自閉症を脳回路から見分ける先端人工知能技術を開発―人種を超えたバイオマーカー・自閉症の実体：脳回路の変位―
+* URL:https://www.amed.go.jp/news/release_20160414.html
+*　自閉スペクトラム症（ASD）を脳回路から見分けるバイオマーカーを世界に先駆けて発見しました。脳回路を構成する約1万個の機能的結合のうち、わずか16個における結合強度の重み付け和がASD当事者・非当事者を見分ける1次元の物差し（生物学的次元）となり、日本の3施設データで85％、米国の公開データで75％の正答率でASDを予測することができました。
+
+## Deep learning of spontaneous arousal fluctuations detects early cholinergic defects across neurodevelopmental mouse models and patients.
+* URL:https://ircn.jp/pressrelease/20190723_hensch
+* 自閉症スペクトラム障害（ASD）のマウスモデルを用い、特徴的な瞳孔拡張を測定後、機械学習によってその特徴を検出するアルゴリズムを構築した。さらにはそのアルゴリズムを応用し、レット症候群の患者を1-2歳ほどの若齢で80%近く識別することに成功
